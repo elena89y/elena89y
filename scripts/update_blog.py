@@ -4,6 +4,7 @@
 - 블로그 접속에 실패하면 README를 건드리지 않고 정상 종료한다(기존 목록 유지).
 """
 
+import os
 import re
 import sys
 import urllib.request
@@ -40,14 +41,23 @@ def fetch_posts():
     return posts
 
 
+def report(msg: str):
+    """콘솔과 Actions 실행 요약 페이지에 결과를 남긴다."""
+    print(msg)
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a", encoding="utf-8") as f:
+            f.write(msg + "\n")
+
+
 def main():
     try:
         posts = fetch_posts()
     except Exception as err:  # 블로그 일시 장애로 README가 비지 않게
-        print(f"blog feed unavailable, keeping current list: {err}")
+        report(f"⚠️ 블로그 피드를 읽지 못해 기존 목록을 유지합니다: {err}")
         return 0
     if not posts:
-        print("no posts found, keeping current list")
+        report("⚠️ 글을 찾지 못해 기존 목록을 유지합니다")
         return 0
 
     text = README.read_text(encoding="utf-8")
@@ -55,9 +65,9 @@ def main():
     new = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda _: block, text, flags=re.S)
     if new != text:
         README.write_text(new, encoding="utf-8")
-        print("README updated")
+        report(f"✅ 블로그 글 {len(posts)}개를 읽어 README를 갱신했습니다")
     else:
-        print("no change")
+        report(f"✅ 블로그 글 {len(posts)}개를 읽었고, 변경 사항은 없습니다")
     return 0
 
 
