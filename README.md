@@ -6,6 +6,8 @@
 
 <a href="mailto:lenash789@gmail.com"><img src="https://img.shields.io/badge/Email-lenash789@gmail.com-7c3aed?style=flat-square&logo=gmail&logoColor=white" /></a>
 <a href="https://iridescentseraphim.org"><img src="https://img.shields.io/badge/Blog-iridescentseraphim.org-ec4899?style=flat-square&logo=wordpress&logoColor=white" /></a>
+<br/>
+<img src="https://komarev.com/ghpvc/?username=elena89y&label=Profile%20Views&color=7c3aed&style=flat-square" alt="Profile Views" />
 
 </div>
 
@@ -58,6 +60,14 @@
 | --- | --- | --- |
 | **롤플레잉 채팅 서비스** | 개인 (진행 중) | AI 캐릭터와 롤플레잉 대화를 하는 채팅 서비스. 캐릭터 이미지는 ComfyUI 노드 워크플로(캐릭터 고정 생성 · 영역 지정 편집 · 인페인팅)와 Stable Diffusion(SDXL)으로 직접 제작 |
 | **한국어 소형 LLM** | 개인 (진행 중) | 한국어 위키 데이터로 LLaMA 스타일 디코더 트랜스포머를 처음부터 직접 구현·학습 |
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=elena89y&locale=ko&hide_border=true&background=00000000&ring=7C3AED&fire=EC4899&currStreakLabel=7C3AED&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E&stroke=8B949E40" alt="GitHub Streak" />
+
+</div>
 
 ## 💼 Experience
 
