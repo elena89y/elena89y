@@ -34,6 +34,8 @@
   <img src="https://img.shields.io/badge/RAGAS-009ACD?style=flat-square" />
   <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square" />
   <img src="https://img.shields.io/badge/SDXL-8A2BE2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Stable_Diffusion-A855F7?style=flat-square" />
+  <img src="https://img.shields.io/badge/ComfyUI-172B4D?style=flat-square" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
@@ -56,7 +58,7 @@
 
 | 프로젝트 | 역할 | 한 줄 소개 |
 | --- | --- | --- |
-| **롤플레잉 채팅 서비스** | 개인 (진행 중) | AI 캐릭터와 롤플레잉 대화를 하는 채팅 서비스 |
+| **롤플레잉 채팅 서비스** | 개인 (진행 중) | AI 캐릭터와 롤플레잉 대화를 하는 채팅 서비스. 캐릭터 이미지는 ComfyUI 노드 워크플로(캐릭터 고정 생성 · 영역 지정 편집 · 인페인팅)와 Stable Diffusion(SDXL)으로 직접 제작 |
 | **한국어 소형 LLM** | 개인 (진행 중) | 한국어 위키 데이터로 LLaMA 스타일 디코더 트랜스포머를 처음부터 직접 구현·학습 |
 
 ## 💼 Experience
