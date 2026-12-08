@@ -68,6 +68,18 @@
 - **AI 엔지니어링 부트캠프** · 코드잇 8기
 - **해외영업 (B2B)** · 약 7년 — 최근 PASSTECH Overseas Sales Manager
 
+## 📝 Recent Posts
+
+<!-- BLOG:START -->
+- [China Is Not Just Catching Up in AI—It Is Changing the Rules](https://iridescentseraphim.org/2026/09/01/china-is-not-just-catching-up-in-ai-it-is-changing-the-rules/) · 2026-09-01
+- [AI Is Getting Smarter—but Are We Getting Any Safer?](https://iridescentseraphim.org/2026/09/01/ai-is-getting-smarter-but-are-we-getting-any-safer/) · 2026-09-01
+- [[AI 기술 개념 #17] AI 모델 서빙 아키텍처: Streamlit, FastAPI와 Triton Inference Server](https://iridescentseraphim.org/2026/09/01/ai-%ea%b8%b0%ec%88%a0-%ea%b0%9c%eb%85%90-17-ai-%eb%aa%a8%eb%8d%b8-%ec%84%9c%eb%b9%99-%ec%95%84%ed%82%a4%ed%85%8d%ec%b2%98-streamlit-fastapi%ec%99%80-triton-inference-server/) · 2026-09-01
+- [[AI 기술 개념 #16] AI 모델 서빙과 웹서비스 아키텍처: Streamlit, FastAPI, Docker](https://iridescentseraphim.org/2026/09/01/ai-%ea%b8%b0%ec%88%a0-%ea%b0%9c%eb%85%90-16-ai-%eb%aa%a8%eb%8d%b8-%ec%84%9c%eb%b9%99%ea%b3%bc-%ec%9b%b9%ec%84%9c%eb%b9%84%ec%8a%a4-%ec%95%84%ed%82%a4%ed%85%8d%ec%b2%98-streamlit-fastapi-docker/) · 2026-09-01
+- [[AI 기술 개념 #15] 딥러닝 모델 최적화와 배포: ONNX, TensorRT, Quantization](https://iridescentseraphim.org/2026/09/01/ai-%ea%b8%b0%ec%88%a0-%ea%b0%9c%eb%85%90-15-%eb%94%a5%eb%9f%ac%eb%8b%9d-%eb%aa%a8%eb%8d%b8-%ec%b5%9c%ec%a0%81%ed%99%94%ec%99%80-%eb%b0%b0%ed%8f%ac-onnx-tensorrt-quantization/) · 2026-09-01
+<!-- BLOG:END -->
+
+<sub>[iridescentseraphim.org](https://iridescentseraphim.org)에 올라오는 새 글이 매일 자동으로 반영됩니다.</sub>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:ec4899,100:7c3aed&height=100&section=footer" width="100%" />
