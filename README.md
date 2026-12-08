@@ -31,7 +31,7 @@
   <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/RAGAS-009ACD?style=flat-square" />
   <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square" />
-  <img src="https://img.shields.io/badge/Weights_&_Biases-FFBE00?style=flat-square&logo=weightsandbiases&logoColor=black" />
+  <img src="https://img.shields.io/badge/Weights_%26_Biases-FFBE00?style=flat-square&logo=weightsandbiases&logoColor=black" />
   <img src="https://img.shields.io/badge/Stable_Diffusion-A855F7?style=flat-square" />
   <img src="https://img.shields.io/badge/ComfyUI-172B4D?style=flat-square" />
 </p>
