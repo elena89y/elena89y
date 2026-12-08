@@ -29,8 +29,6 @@
 </p>
 <p>
   <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
-  <img src="https://img.shields.io/badge/ChromaDB-FF6B35?style=flat-square" />
   <img src="https://img.shields.io/badge/RAGAS-009ACD?style=flat-square" />
   <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square" />
   <img src="https://img.shields.io/badge/Stable_Diffusion-A855F7?style=flat-square" />
@@ -50,7 +48,7 @@
 | [**Dodu**](https://github.com/the-dodu-team/dodu) | 프런트엔드 · 리서치 | 스스로 정한 작업의 시작 약속을 실제 행동으로 연결하도록 돕는 웹앱/PWA (진행 중) | React + TypeScript · Spring Boot · FCM 푸시 |
 | [**Zeta Story Archive**](https://github.com/elena89y/zeta-story-archive) | 개인 | AI 스토리 플랫폼 제타의 장면을 구조화해 기록하고, 고정한 기억을 `*지문*`으로 입력창에 다시 넣는 크롬 익스텐션 | 규칙 기반 + 선택형 LLM 분석, 실패 시 자동 대체 · 실제 Chromium E2E |
 | [**AdNova**](https://github.com/elena89y/ai-ad-generator-AdNova) | 팀장 · PM · Full-stack | 상품 사진은 그대로 두고 배경·무드만 바꾼 광고 이미지와 카피를 만드는 서비스 | OAuth 로그인·크레딧 구독·SNS 공유 백엔드(FastAPI) · Next.js 프런트엔드 전체 디자인·구현, 관리자 대시보드 기획 · Higgsfield AI로 메인 영상 제작 · CI(GitHub Actions) · GCP [배포](https://adnova.iridescentseraphim.org/) |
-| [**RFP RAG System**](https://github.com/elena89y/AI-based-RFP-RAG-System) | 팀장 · PM · 평가 설계 | 공공조달 제안요청서(HWP 665 + PDF 25)를 묻고 답하는 RAG 시스템 | 로컬 LLM(Ollama) · ChromaDB · 500문항 평가셋과 RAGAS 평가 |
+| [**RFP RAG System**](https://github.com/elena89y/AI-based-RFP-RAG-System) | 팀장 · PM · 평가 설계 | 공공조달 제안요청서(HWP 665 + PDF 25)를 묻고 답하는 RAG 시스템 | 평가셋 500문항(5개 유형) 설계 · RAGAS + 커스텀 지표(False Refusal · Wrong Amount Rate) 평가 설계 총괄 · eval_batch 25개 통합 검수 |
 | [**Pill-tering / Pill Image Recognition**](https://github.com/elena89y/Oral_Pill_Image_Recognition_Team3) | 팀장 · PM · AI Engineer | 경구용 알약 이미지 객체 탐지 | YOLOv8s · Kaggle mAP **0.99451**, **1위** |
 
 ### 🔒 비공개 프로젝트
