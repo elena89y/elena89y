@@ -1,8 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:ec4899,100:38bdf8&height=190&section=header&text=AI%20Product%20Engineer&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=%EC%9C%A0%EC%97%B0%EC%A0%95%20%C2%B7%20%EA%B8%B0%ED%9A%8D%EB%B6%80%ED%84%B0%20%EB%B0%B0%ED%8F%AC%EA%B9%8C%EC%A7%80&descSize=18&descAlignY=58" width="100%" alt="AI Product Engineer · 유연정" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:ec4899,100:38bdf8&height=190&section=header&text=AI%20Product%20Engineer&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=%EC%9C%A0%EC%97%B0%EC%A0%95%20%C2%B7%20Yeonjeong%20Yoo&descSize=20&descAlignY=58" width="100%" alt="AI Product Engineer · 유연정 · Yeonjeong Yoo" />
 
-**From the problem to the shipped product — planning, building, and evaluating AI services.**
+### 비즈니스 요구사항을 AI 기술로 연결해 실제 서비스로 구현합니다
+
+문제를 정의하고, 검증 가능한 기준으로 AI 시스템을 개선합니다<br/>
+<sub>B2B 해외영업 7년 · 팀 프로젝트 팀장·PM · 🌏 한국어 · English · 日本語 · Deutsch</sub>
 
 <a href="mailto:lenash789@gmail.com"><img src="https://img.shields.io/badge/Email-lenash789@gmail.com-7c3aed?style=flat-square&logo=gmail&logoColor=white" /></a>
 <a href="https://iridescentseraphim.org"><img src="https://img.shields.io/badge/Blog-iridescentseraphim.org-ec4899?style=flat-square&logo=wordpress&logoColor=white" /></a>
@@ -10,13 +13,6 @@
 <img src="https://komarev.com/ghpvc/?username=elena89y&label=Profile%20Views&color=7c3aed&style=flat-square" alt="Profile Views" />
 
 </div>
-
-## 👋 About
-
-- 약 7년의 B2B 해외영업 경력을 거쳐, **AI 서비스를 기획하고 직접 만드는** 엔지니어로 전환하고 있습니다.
-- 팀 프로젝트에서는 **팀장·PM**을 맡아 문제 정의, 평가 기준 설계, 배포까지 이끌고, 백엔드와 AI 파이프라인을 직접 구현합니다.
-- 결과물은 **평가로 증명**하는 것을 중요하게 생각합니다. RAG는 500문항 평가셋으로, 서비스는 자동 테스트로 검증합니다.
-- 🌏 한국어 · English · 日本語 · Deutsch
 
 ## 🛠 Tech Stack
 
