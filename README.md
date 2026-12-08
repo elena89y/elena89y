@@ -1,6 +1,6 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:ec4899,100:38bdf8&height=190&section=header&text=AI%20Product%20Engineer&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=%EC%9C%A0%EC%97%B0%EC%A0%95%20%C2%B7%20Yeonjeong%20Yoo&descSize=20&descAlignY=58" width="100%" alt="AI Product Engineer · 유연정 · Yeonjeong Yoo" />
-<h3>비즈니스 요구사항을 AI 기술로 연결해 실제 서비스로 구현합니다</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:ec4899,100:38bdf8&height=170&section=header&text=AI%20Product%20Engineer&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=%EC%9C%A0%EC%97%B0%EC%A0%95%20%C2%B7%20Yeonjeong%20Yoo&descSize=20&descAlignY=62" width="100%" alt="AI Product Engineer · 유연정 · Yeonjeong Yoo" /><br/>
+<b><big>비즈니스 요구사항을 AI 기술로 연결해 실제 서비스로 구현합니다</big></b><br/>
 문제를 정의하고, 검증 가능한 기준으로 AI 시스템을 개선합니다<br/>
 <sub>B2B 해외영업 7년 · 팀 프로젝트 팀장·PM · 🌏 한국어 · English · 日本語 · Deutsch</sub>
 <br/><br/>
