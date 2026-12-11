@@ -73,11 +73,11 @@
 ## 📝 Recent Posts
 
 <!-- BLOG:START -->
+- [A GPU Driver Opened the Door: What the NHN Cloud Breach in Gwangju Means for AI Builders](https://iridescentseraphim.org/2026/12/11/a-gpu-driver-opened-the-door-what-the-nhn-cloud-breach-in-gwangju-means-for-ai-builders/) · 2026-12-11
+- [GPU 드라이버 하나에 뚫린 광주 AI 데이터센터: NHN클라우드 침해사고가 AI 서비스 빌더에게 던지는 질문](https://iridescentseraphim.org/2026/12/11/gpu-%eb%93%9c%eb%9d%bc%ec%9d%b4%eb%b2%84-%ed%95%98%eb%82%98%ec%97%90-%eb%9a%ab%eb%a6%b0-%ea%b4%91%ec%a3%bc-ai-%eb%8d%b0%ec%9d%b4%ed%84%b0%ec%84%bc%ed%84%b0-nhn%ed%81%b4%eb%9d%bc%ec%9a%b0%eb%93%9c/) · 2026-12-11
+- [Microsoft Asks Congress for the Power to Halt Dangerous AI Releases. What AI Builders Should Prepare For](https://iridescentseraphim.org/2026/12/11/microsoft-asks-congress-for-the-power-to-halt-dangerous-ai-releases-what-ai-builders-should-prepare-for/) · 2026-12-11
+- [마이크로소프트가 의회에 ‘위험한 AI 모델 출시를 멈출 권한’을 요구했다: AI 서비스 빌더가 미리 준비할 것들](https://iridescentseraphim.org/2026/12/11/%eb%a7%88%ec%9d%b4%ed%81%ac%eb%a1%9c%ec%86%8c%ed%94%84%ed%8a%b8%ea%b0%80-%ec%9d%98%ed%9a%8c%ec%97%90-%ec%9c%84%ed%97%98%ed%95%9c-ai-%eb%aa%a8%eb%8d%b8-%ec%b6%9c%ec%8b%9c%eb%a5%bc-%eb%a9%88%ec%b6%9c/) · 2026-12-11
 - [OpenAI, Microsoft, Nvidia and Notion Want Your Agent’s Context to Be Portable. What Builders Should Make of It](https://iridescentseraphim.org/2026/12/08/openai-microsoft-nvidia-and-notion-want-your-agents-context-to-be-portable-what-builders-should-make-of-it/) · 2026-12-08
-- [OpenAI·마이크로소프트·엔비디아·노션의 ‘Interoperable Context’: AI 에이전트의 맥락은 정말 들고 다닐 수 있을까](https://iridescentseraphim.org/2026/12/08/openai%c2%b7%eb%a7%88%ec%9d%b4%ed%81%ac%eb%a1%9c%ec%86%8c%ed%94%84%ed%8a%b8%c2%b7%ec%97%94%eb%b9%84%eb%94%94%ec%95%84%c2%b7%eb%85%b8%ec%85%98%ec%9d%98-interoperable-context-ai-%ec%97%90%ec%9d%b4/) · 2026-12-08
-- [China Is Not Just Catching Up in AI—It Is Changing the Rules](https://iridescentseraphim.org/2026/09/01/china-is-not-just-catching-up-in-ai-it-is-changing-the-rules/) · 2026-09-01
-- [AI Is Getting Smarter—but Are We Getting Any Safer?](https://iridescentseraphim.org/2026/09/01/ai-is-getting-smarter-but-are-we-getting-any-safer/) · 2026-09-01
-- [[AI 기술 개념 #17] AI 모델 서빙 아키텍처: Streamlit, FastAPI와 Triton Inference Server](https://iridescentseraphim.org/2026/09/01/ai-%ea%b8%b0%ec%88%a0-%ea%b0%9c%eb%85%90-17-ai-%eb%aa%a8%eb%8d%b8-%ec%84%9c%eb%b9%99-%ec%95%84%ed%82%a4%ed%85%8d%ec%b2%98-streamlit-fastapi%ec%99%80-triton-inference-server/) · 2026-09-01
 <!-- BLOG:END -->
 
 <sub>[iridescentseraphim.org](https://iridescentseraphim.org)에 올라오는 새 글이 매일 자동으로 반영됩니다.</sub>
