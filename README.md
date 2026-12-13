@@ -47,15 +47,20 @@
 | [**RFP RAG System**](https://github.com/elena89y/AI-based-RFP-RAG-System) | 팀장 · PM · 평가 설계 | 공공조달 제안요청서(HWP 665 + PDF 25)를 묻고 답하는 RAG 시스템 | 요구사항 명세서·기능명세서 작성 · 평가셋 500문항(5개 유형) 설계 · RAGAS + 커스텀 지표(False Refusal · Wrong Amount Rate) 평가 설계 총괄 · eval_batch 25개 통합 검수 |
 | [**Pill-tering / Pill Image Recognition**](https://github.com/elena89y/Oral_Pill_Image_Recognition_Team3) | 팀장 · PM · AI Engineer | 경구용 알약 이미지 객체 탐지 | YOLOv8s 최종 모델 코드 작성(0.989 → 0.994) · Faster R-CNN 백본(ResNet50/101/34) 비교 실험 후 YOLO 전환 제안 · W&B 실험 추적 파이프라인 구축 · 추론 Normalize 누락 발견(0.675 → 0.816) · AMP로 GPU OOM 해결 · Kaggle mAP **0.99451**, **1위** |
 
-### 🔒 비공개 프로젝트
+### 🔒 비공개 프로젝트 (진행중/상단일수록 최신순)
 
 | 프로젝트 | 역할 | 한 줄 소개 |
 | --- | --- | --- |
-| **Mind Buddy** (청소년 마음관리 AI) | 아이들이아이앤씨 인턴 · AI Engineer (완료) | 청소년이 고민을 털어놓고 사실·해석·감정을 정리하도록 돕는 AI 마음관리 웹앱. FastAPI + React, 한국어 BM25 + 임베딩 + Qdrant + RRF 하이브리드 검색 RAG, 생성 전후 근거 검증·재작성, 위기 표현 대응 안전 흐름, 감정일기·마음 체크, 자동 회귀 테스트 485개 |
 | **AION Editorial** (AI 이슈 칼럼 에이전트) | 개인 (진행 중) | AI 최신 이슈를 자동 수집하고, 심층 분석과 개인화된 기술적 견해를 담은 한국어·영어 칼럼을 작성해 사용자 승인 후 블로그([iridescentseraphim.org](https://iridescentseraphim.org))에 발행하는 독립 AI 에이전트 시스템 |
-| **롤플레잉 채팅 서비스** | 개인 (진행 중) | AI 캐릭터와 롤플레잉 대화를 하는 채팅 서비스. 캐릭터 이미지는 ComfyUI 노드 워크플로(캐릭터 고정 생성 · 영역 지정 편집 · 인페인팅)와 Stable Diffusion(SDXL)으로 직접 제작 |
 | **한국어 소형 언어모델** | 개인 (진행 중) | 공개 가중치 없이 무작위 초기화부터 직접 학습하는 한국어 중심 Transformer. 바이트 BPE 토크나이저(한·영 비율, 형태소 경계, 사전 크기) 비교 → 국소 합성곱 분기를 더한 17.9M 파라미터 모델을 RTX 5080에서 1억 토큰 학습 → 샘플링·QA 학습까지 46차 실험을 기록 |
 | **AI 사주 서비스** (RAG 기반) | 개인 (진행 중) | 한국천문연구원(KASI) 절기 데이터로 만세력·간지를 직접 계산하는 사주 엔진에, 명리 지식베이스 RAG 검색과 LLM 해석을 결합한 AI 사주 해석 서비스 |
+| **롤플레잉 채팅 서비스** | 개인 (진행 중) | AI 캐릭터와 롤플레잉 대화를 하는 채팅 서비스. 캐릭터 이미지는 ComfyUI 노드 워크플로(캐릭터 고정 생성 · 영역 지정 편집 · 인페인팅)와 Stable Diffusion(SDXL)으로 직접 제작 |
+
+### 🔒 비공개 프로젝트 (완료/상단일수록 최신순)
+
+| 프로젝트 | 역할 | 한 줄 소개 |
+| --- | --- | --- |
+| **청소년 마음관리 앱** | 아이들이아이앤씨 인턴 · AI Engineer (완료) | 청소년이 고민을 털어놓고 사실·해석·감정을 정리하도록 돕는 챗봇 및 활동을 통한 마음관리 웹앱. FastAPI + React, 한국어 BM25 + 임베딩 + Qdrant + RRF 하이브리드 검색 RAG, 생성 전후 근거 검증·재작성, 위기 표현 대응 안전 흐름, 감정일기·마음 체크, 자동 회귀 테스트 485개 |
 
 ## 📊 GitHub Stats
 
