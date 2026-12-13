@@ -45,18 +45,18 @@ I define the problem first, then improve AI systems against measurable criteria<
 
 #### 🟢 In progress
 
-| Project | Role | Summary | Highlights |
-| --- | --- | --- | --- |
-| [**Dodu**](https://github.com/the-dodu-team/dodu) | Frontend · Research | A web app / PWA that helps people turn the start commitments they set for their own tasks into actual action | Built the home, onboarding, commitment create/manage and photo-verification screens in React + TypeScript · Connected login, session restore, commitment and self-report APIs · Notification permission check and recovery flow · Focus handling on screen transitions and calendar accessibility |
+| Project | Summary |
+| :-- | :-- |
+| [**Dodu**](https://github.com/the-dodu-team/dodu)<br><sub>Frontend&nbsp;·&nbsp;Research</sub> | A web app / PWA that helps people turn the start commitments they set for their own tasks into actual action<br><sub>Built the home, onboarding, commitment create/manage and photo-verification screens in React + TypeScript · Connected login, session restore, commitment and self-report APIs · Notification permission check and recovery flow · Focus handling on screen transitions and calendar accessibility</sub> |
 
 #### ✅ Completed
 
-| Project | Role | Summary | Highlights |
-| --- | --- | --- | --- |
-| [**Zeta Story Archive**](https://github.com/elena89y/zeta-story-archive) | Solo (pre-assignment for Scatter Lab's Zeta) | A Chrome extension that records scenes from the AI story platform Zeta in a structured form and feeds pinned memories back into the input box as `*narration*` | Rule-based + optional LLM analysis with automatic fallback on failure · E2E tests on real Chromium |
-| [**AdNova**](https://github.com/elena89y/ai-ad-generator-AdNova) | Team lead · PM · Full-stack | Generates ad images and copy by changing only the background and mood while keeping the product photo intact | Wrote the requirements, functional and API specs · OAuth login, credit subscription and SNS sharing backend (FastAPI) · Designed and built the entire Next.js frontend, planned the admin dashboard · Produced the main video with Higgsfield AI · CI (GitHub Actions) · GCP [deployment](https://adnova.iridescentseraphim.org/) |
-| [**RFP RAG System**](https://github.com/elena89y/AI-based-RFP-RAG-System) | Team lead · PM · Evaluation design | A RAG system that answers questions about public procurement RFPs (665 HWP + 25 PDF) | Wrote the requirements and functional specs · Designed a 500-question evaluation set (5 types) · Led evaluation design with RAGAS + custom metrics (False Refusal · Wrong Amount Rate) · Reviewed all 25 eval_batch runs |
-| [**Pill-tering / Pill Image Recognition**](https://github.com/elena89y/Oral_Pill_Image_Recognition_Team3) | Team lead · PM · AI Engineer | Object detection for oral pill images | Wrote the final YOLOv8s model code (0.989 → 0.994) · Compared Faster R-CNN backbones (ResNet50/101/34) and proposed switching to YOLO · Built a W&B experiment tracking pipeline · Found a missing Normalize step at inference (0.675 → 0.816) · Fixed GPU OOM with AMP · Kaggle mAP **0.99451**, **1st place** |
+| Project | Summary |
+| :-- | :-- |
+| [**Zeta&nbsp;Story&nbsp;Archive**](https://github.com/elena89y/zeta-story-archive)<br><sub>Solo&nbsp;(pre-assignment&nbsp;for&nbsp;Scatter&nbsp;Lab's&nbsp;Zeta)</sub> | A Chrome extension that records scenes from the AI story platform Zeta in a structured form and feeds pinned memories back into the input box as `*narration*`<br><sub>Rule-based + optional LLM analysis with automatic fallback on failure · E2E tests on real Chromium</sub> |
+| [**AdNova**](https://github.com/elena89y/ai-ad-generator-AdNova)<br><sub>Team&nbsp;lead&nbsp;·&nbsp;PM&nbsp;·&nbsp;Full-stack</sub> | Generates ad images and copy by changing only the background and mood while keeping the product photo intact<br><sub>Wrote the requirements, functional and API specs · OAuth login, credit subscription and SNS sharing backend (FastAPI) · Designed and built the entire Next.js frontend, planned the admin dashboard · Produced the main video with Higgsfield AI · CI (GitHub Actions) · GCP [deployment](https://adnova.iridescentseraphim.org/)</sub> |
+| [**RFP&nbsp;RAG&nbsp;System**](https://github.com/elena89y/AI-based-RFP-RAG-System)<br><sub>Team&nbsp;lead&nbsp;·&nbsp;PM&nbsp;·&nbsp;Evaluation&nbsp;design</sub> | A RAG system that answers questions about public procurement RFPs (665 HWP + 25 PDF)<br><sub>Wrote the requirements and functional specs · Designed a 500-question evaluation set (5 types) · Led evaluation design with RAGAS + custom metrics (False Refusal · Wrong Amount Rate) · Reviewed all 25 eval_batch runs</sub> |
+| [**Pill-tering&nbsp;/&nbsp;Pill&nbsp;Image&nbsp;Recognition**](https://github.com/elena89y/Oral_Pill_Image_Recognition_Team3)<br><sub>Team&nbsp;lead&nbsp;·&nbsp;PM&nbsp;·&nbsp;AI&nbsp;Engineer</sub> | Object detection for oral pill images<br><sub>Wrote the final YOLOv8s model code (0.989 → 0.994) · Compared Faster R-CNN backbones (ResNet50/101/34) and proposed switching to YOLO · Built a W&B experiment tracking pipeline · Found a missing Normalize step at inference (0.675 → 0.816) · Fixed GPU OOM with AMP · Kaggle mAP **0.99451**, **1st place**</sub> |
 
 ## 🔒 Private Projects
 <sub>Code is private · Newest first</sub>
