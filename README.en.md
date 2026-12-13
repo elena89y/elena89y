@@ -58,7 +58,7 @@ I define the problem first, then improve AI systems against measurable criteria<
 | [**RFP RAG System**](https://github.com/elena89y/AI-based-RFP-RAG-System) | Team lead · PM · Evaluation design | A RAG system that answers questions about public procurement RFPs (665 HWP + 25 PDF) | Wrote the requirements and functional specs · Designed a 500-question evaluation set (5 types) · Led evaluation design with RAGAS + custom metrics (False Refusal · Wrong Amount Rate) · Reviewed all 25 eval_batch runs |
 | [**Pill-tering / Pill Image Recognition**](https://github.com/elena89y/Oral_Pill_Image_Recognition_Team3) | Team lead · PM · AI Engineer | Object detection for oral pill images | Wrote the final YOLOv8s model code (0.989 → 0.994) · Compared Faster R-CNN backbones (ResNet50/101/34) and proposed switching to YOLO · Built a W&B experiment tracking pipeline · Found a missing Normalize step at inference (0.675 → 0.816) · Fixed GPU OOM with AMP · Kaggle mAP **0.99451**, **1st place** |
 
-### 🔒 Private projects
+## 🔒 Private Projects
 <sub>Code is private · Newest first</sub>
 
 #### 🟢 In progress
