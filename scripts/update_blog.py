@@ -20,7 +20,8 @@ from pathlib import Path
 FEED_URL = "https://iridescentseraphim.org/feed/"
 API_URL = "https://public-api.wordpress.com/rest/v1.1/sites/iridescentseraphim.org/posts/?number=30&fields=title,URL,date"
 UA = {"User-Agent": "Mozilla/5.0 (profile-readme-updater)"}
-README = Path(__file__).resolve().parent.parent / "README.md"
+ROOT = Path(__file__).resolve().parent.parent
+READMES = [ROOT / "README.md", ROOT / "README.en.md"]
 MAX_POSTS = 5
 START, END = "<!-- BLOG:START -->", "<!-- BLOG:END -->"
 
@@ -94,12 +95,18 @@ def main():
         report("⚠️ 글을 찾지 못해 기존 목록을 유지합니다")
         return 0
 
-    text = README.read_text(encoding="utf-8")
     block = f"{START}\n" + "\n".join(posts) + f"\n{END}"
-    new = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda _: block, text, flags=re.S)
-    if new != text:
-        README.write_text(new, encoding="utf-8")
-        report(f"✅ {source}에서 블로그 글 {len(posts)}개를 읽어 README를 갱신했습니다")
+    changed = []
+    for readme in READMES:
+        if not readme.exists():
+            continue
+        text = readme.read_text(encoding="utf-8")
+        new = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda _: block, text, flags=re.S)
+        if new != text:
+            readme.write_text(new, encoding="utf-8")
+            changed.append(readme.name)
+    if changed:
+        report(f"✅ {source}에서 블로그 글 {len(posts)}개를 읽어 {', '.join(changed)}를 갱신했습니다")
     else:
         report(f"✅ {source}에서 블로그 글 {len(posts)}개를 읽었고, 변경 사항은 없습니다")
     return 0

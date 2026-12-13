@@ -23,7 +23,7 @@ jobs:
       - run: python scripts/update_blog.py
       - name: Commit if changed
         run: |
-          if git diff --quiet README.md; then
+          if git diff --quiet README.md README.en.md; then
             echo "README unchanged"
             exit 0
           fi
