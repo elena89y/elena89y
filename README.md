@@ -54,8 +54,8 @@
 
 | 프로젝트 | 소개 |
 | :-- | :-- |
-| **AION&nbsp;Editorial**<br><sub>AI&nbsp;이슈&nbsp;칼럼&nbsp;에이전트&nbsp;·&nbsp;개인</sub> | AI 최신 이슈를 자동 수집하고, 심층 분석과 개인화된 기술적 견해를 담은 한국어·영어 칼럼을 작성해 사용자 승인 후 블로그([iridescentseraphim.org](https://iridescentseraphim.org))에 발행하는 독립 AI 에이전트 시스템 |
-| **한국어&nbsp;소형&nbsp;언어모델**<br><sub>From&nbsp;scratch&nbsp;·&nbsp;개인</sub> | 공개 가중치 없이 무작위 초기화부터 직접 학습하는 한국어 중심 Transformer<br><sub>바이트 BPE 토크나이저(한·영 비율, 형태소 경계, 사전 크기) 비교 → 국소 합성곱 분기를 더한 17.9M 파라미터 모델을 RTX 5080에서 1억 토큰 학습 → 샘플링·QA 학습까지 46차 실험 기록</sub> |
+| **AION&nbsp;Editorial**<br><sub>AI&nbsp;이슈&nbsp;칼럼&nbsp;에이전트&nbsp;·&nbsp;개인<br>기획&nbsp;2026.12.08</sub> | AI 최신 이슈를 자동 수집하고, 심층 분석과 개인화된 기술적 견해를 담은 한국어·영어 칼럼을 작성해 사용자 승인 후 블로그([iridescentseraphim.org](https://iridescentseraphim.org))에 발행하는 독립 AI 에이전트 시스템 |
+| **한국어&nbsp;소형&nbsp;언어모델**<br><sub>From&nbsp;scratch&nbsp;·&nbsp;개인<br>기획&nbsp;2026.11.22</sub> | 공개 가중치 없이 무작위 초기화부터 직접 학습하는 한국어 중심 Transformer<br><sub>바이트 BPE 토크나이저(한·영 비율, 형태소 경계, 사전 크기) 비교 → 국소 합성곱 분기를 더한 17.9M 파라미터 모델을 RTX 5080에서 1억 토큰 학습 → 샘플링·QA 학습까지 46차 실험 기록</sub> |
 | **AI&nbsp;사주&nbsp;서비스**<br><sub>RAG&nbsp;기반&nbsp;·&nbsp;개인</sub> | 한국천문연구원(KASI) 절기 데이터로 만세력·간지를 직접 계산하는 사주 엔진에, 명리 지식베이스 RAG 검색과 LLM 해석을 결합한 AI 사주 해석 서비스 |
 | **롤플레잉&nbsp;채팅&nbsp;서비스**<br><sub>개인</sub> | AI 캐릭터와 롤플레잉 대화를 하는 채팅 서비스<br><sub>캐릭터 이미지는 ComfyUI 노드 워크플로(캐릭터 고정 생성 · 영역 지정 편집 · 인페인팅)와 Stable Diffusion(SDXL)으로 직접 제작</sub> |
 
@@ -63,7 +63,7 @@
 
 | 프로젝트 | 소개 |
 | :-- | :-- |
-| **청소년&nbsp;마음관리&nbsp;앱**<br><sub>아이들이아이앤씨&nbsp;인턴&nbsp;·&nbsp;AI&nbsp;Engineer</sub> | 청소년이 고민을 털어놓고 사실·해석·감정을 정리하도록 돕는 챗봇 및 활동을 통한 마음관리 웹앱<br><sub>FastAPI + React · 한국어 BM25 + 임베딩 + Qdrant + RRF 하이브리드 검색 RAG · 생성 전후 근거 검증·재작성 · 위기 표현 대응 안전 흐름 · 감정일기·마음 체크 · 자동 회귀 테스트 485개</sub> |
+| **청소년&nbsp;마음관리&nbsp;앱**<br><sub>아이들이아이앤씨&nbsp;인턴&nbsp;·&nbsp;AI&nbsp;Engineer<br>기획&nbsp;2026.10.01</sub> | 청소년이 고민을 털어놓고 사실·해석·감정을 정리하도록 돕는 챗봇 및 활동을 통한 마음관리 웹앱<br><sub>FastAPI + React · 한국어 BM25 + 임베딩 + Qdrant + RRF 하이브리드 검색 RAG · 생성 전후 근거 검증·재작성 · 위기 표현 대응 안전 흐름 · 감정일기·마음 체크 · 자동 회귀 테스트 485개</sub> |
 
 ## 📊 GitHub Stats
 
