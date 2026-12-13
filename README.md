@@ -69,6 +69,7 @@
 | **한국어&nbsp;소형&nbsp;언어모델**<br><sub>From&nbsp;scratch&nbsp;·&nbsp;개인<br>기획&nbsp;2026.11.22</sub> | **공개 가중치 없이 무작위 초기화부터 직접 학습하는 한국어 중심 Transformer**<br><sub>바이트 BPE 토크나이저(한·영 비율, 형태소 경계, 사전 크기) 비교 → 국소 합성곱 분기를 더한 17.9M 파라미터 모델을 RTX 5080에서 1억 토큰 학습 → 샘플링·QA 학습까지 46차 실험 기록</sub> |
 | **롤플레잉&nbsp;채팅&nbsp;서비스**<br><sub>개인<br>기획&nbsp;2026.08.22</sub> | **AI 캐릭터와 롤플레잉 대화를 하는 채팅 서비스**<br><sub>캐릭터 이미지는 ComfyUI 노드 워크플로(캐릭터 고정 생성 · 영역 지정 편집 · 인페인팅)와 Stable Diffusion(SDXL)으로 직접 제작</sub> |
 | **AI&nbsp;사주&nbsp;서비스**<br><sub>RAG&nbsp;기반&nbsp;·&nbsp;개인<br>기획&nbsp;2026.05.15</sub> | **한국천문연구원(KASI) 절기 데이터로 만세력·간지를 직접 계산하는 사주 엔진에, 명리 지식베이스 RAG 검색과 LLM 해석을 결합한 AI 사주 해석 서비스** |
+| **Global&nbsp;Trade&nbsp;AI&nbsp;Assistant**<br><sub>해외영업&nbsp;자동화&nbsp;·&nbsp;개인<br>기획&nbsp;2026.02.12</sub> | **해외영업에서 반복되는 수출 서류 작성과 바이어 응대 이메일을 자동화하는 AI 시스템**<br><sub>Invoice·Packing List 템플릿 자동 생성(Incoterms·HS 코드·환율 반영) · 상황·국가별 톤 규칙을 비즈니스 로직으로 분리한 이메일 초안 생성 + RAG · 외부 LLM 호출 전 민감정보 제거·로컬 LLM 확장을 전제로 한 보안 설계</sub> |
 
 #### ✅ 완료
 
