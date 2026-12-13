@@ -1,4 +1,4 @@
-<p align="right"><b>🇰🇷 한국어</b> · <a href="https://github.com/elena89y/elena89y/blob/main/README.en.md">🇺🇸 English</a></p>
+<p align="right"><b>🇰🇷 한국어</b> · <a href="https://github.com/elena89y/elena89y/blob/main/README.en.md"US English</a></p>
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:ec4899,100:38bdf8&height=170&section=header&text=AI%20Product%20Engineer&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=%EC%9C%A0%EC%97%B0%EC%A0%95%20%C2%B7%20Yeonjeong%20Yoo&descSize=20&descAlignY=62" width="100%" alt="AI Product Engineer · 유연정 · Yeonjeong Yoo" /><br/>
