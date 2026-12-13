@@ -53,10 +53,10 @@
 
 | 프로젝트 | 소개 |
 | :-- | :-- |
-| [**Zeta&nbsp;Story&nbsp;Archive**](https://github.com/elena89y/zeta-story-archive)<br><sub>개인(제타&nbsp;-&nbsp;스캐터랩&nbsp;지원용&nbsp;사전과제)</sub> | AI 스토리 플랫폼 제타의 장면을 구조화해 기록하고, 고정한 기억을 `*지문*`으로 입력창에 다시 넣는 크롬 익스텐션<br><sub>규칙 기반 + 선택형 LLM 분석, 실패 시 자동 대체 · 실제 Chromium E2E</sub> |
+| [**Zeta&nbsp;Story&nbsp;Archive**](https://github.com/elena89y/zeta-story-archive)<br><sub>개인<br>제타(스캐터랩)&nbsp;지원&nbsp;사전과제</sub> | AI 스토리 플랫폼 제타의 장면을 구조화해 기록하고, 고정한 기억을 `*지문*`으로 입력창에 다시 넣는 크롬 익스텐션<br><sub>규칙 기반 + 선택형 LLM 분석, 실패 시 자동 대체 · 실제 Chromium E2E</sub> |
 | [**AdNova**](https://github.com/elena89y/ai-ad-generator-AdNova)<br><sub>팀장&nbsp;·&nbsp;PM&nbsp;·&nbsp;Full-stack</sub> | 상품 사진은 그대로 두고 배경·무드만 바꾼 광고 이미지와 카피를 만드는 서비스<br><sub>요구사항 및 기능 명세서 / API 명세서 작성 · OAuth 로그인·크레딧 구독·SNS 공유 백엔드(FastAPI) · Next.js 프런트엔드 전체 디자인·구현, 관리자 대시보드 기획 · Higgsfield AI로 메인 영상 제작 · CI(GitHub Actions) · GCP [배포](https://adnova.iridescentseraphim.org/)</sub> |
 | [**RFP&nbsp;RAG&nbsp;System**](https://github.com/elena89y/AI-based-RFP-RAG-System)<br><sub>팀장&nbsp;·&nbsp;PM&nbsp;·&nbsp;평가&nbsp;설계</sub> | 공공조달 제안요청서(HWP 665 + PDF 25)를 묻고 답하는 RAG 시스템<br><sub>요구사항 명세서·기능명세서 작성 · 평가셋 500문항(5개 유형) 설계 · RAGAS + 커스텀 지표(False Refusal · Wrong Amount Rate) 평가 설계 총괄 · eval_batch 25개 통합 검수</sub> |
-| [**Pill-tering&nbsp;/&nbsp;Pill&nbsp;Image&nbsp;Recognition**](https://github.com/elena89y/Oral_Pill_Image_Recognition_Team3)<br><sub>팀장&nbsp;·&nbsp;PM&nbsp;·&nbsp;AI&nbsp;Engineer</sub> | 경구용 알약 이미지 객체 탐지<br><sub>YOLOv8s 최종 모델 코드 작성(0.989 → 0.994) · Faster R-CNN 백본(ResNet50/101/34) 비교 실험 후 YOLO 전환 제안 · W&B 실험 추적 파이프라인 구축 · 추론 Normalize 누락 발견(0.675 → 0.816) · AMP로 GPU OOM 해결 · Kaggle mAP **0.99451**, **1위**</sub> |
+| [**Pill-tering**<br>**Pill&nbsp;Image&nbsp;Recognition**](https://github.com/elena89y/Oral_Pill_Image_Recognition_Team3)<br><sub>팀장&nbsp;·&nbsp;PM&nbsp;·&nbsp;AI&nbsp;Engineer</sub> | 경구용 알약 이미지 객체 탐지<br><sub>YOLOv8s 최종 모델 코드 작성(0.989 → 0.994) · Faster R-CNN 백본(ResNet50/101/34) 비교 실험 후 YOLO 전환 제안 · W&B 실험 추적 파이프라인 구축 · 추론 Normalize 누락 발견(0.675 → 0.816) · AMP로 GPU OOM 해결 · Kaggle mAP **0.99451**, **1위**</sub> |
 
 ## 🔒 Private Projects
 <sub>코드는 비공개 · 상단일수록 최신순</sub>
