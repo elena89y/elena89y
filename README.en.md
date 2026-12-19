@@ -94,11 +94,11 @@ I define the problem first, then improve AI systems against measurable criteria<
 ## 📝 Recent Posts
 
 <!-- BLOG:START -->
-- [A GPU Driver Opened the Door: What the NHN Cloud Breach in Gwangju Means for AI Builders](https://iridescentseraphim.org/2026/12/11/a-gpu-driver-opened-the-door-what-the-nhn-cloud-breach-in-gwangju-means-for-ai-builders/) · 2026-12-11
-- [GPU 드라이버 하나에 뚫린 광주 AI 데이터센터: NHN클라우드 침해사고가 AI 서비스 빌더에게 던지는 질문](https://iridescentseraphim.org/2026/12/11/gpu-%eb%93%9c%eb%9d%bc%ec%9d%b4%eb%b2%84-%ed%95%98%eb%82%98%ec%97%90-%eb%9a%ab%eb%a6%b0-%ea%b4%91%ec%a3%bc-ai-%eb%8d%b0%ec%9d%b4%ed%84%b0%ec%84%bc%ed%84%b0-nhn%ed%81%b4%eb%9d%bc%ec%9a%b0%eb%93%9c/) · 2026-12-11
-- [Microsoft Asks Congress for the Power to Halt Dangerous AI Releases. What AI Builders Should Prepare For](https://iridescentseraphim.org/2026/12/11/microsoft-asks-congress-for-the-power-to-halt-dangerous-ai-releases-what-ai-builders-should-prepare-for/) · 2026-12-11
-- [마이크로소프트가 의회에 ‘위험한 AI 모델 출시를 멈출 권한’을 요구했다: AI 서비스 빌더가 미리 준비할 것들](https://iridescentseraphim.org/2026/12/11/%eb%a7%88%ec%9d%b4%ed%81%ac%eb%a1%9c%ec%86%8c%ed%94%84%ed%8a%b8%ea%b0%80-%ec%9d%98%ed%9a%8c%ec%97%90-%ec%9c%84%ed%97%98%ed%95%9c-ai-%eb%aa%a8%eb%8d%b8-%ec%b6%9c%ec%8b%9c%eb%a5%bc-%eb%a9%88%ec%b6%9c/) · 2026-12-11
-- [OpenAI, Microsoft, Nvidia and Notion Want Your Agent’s Context to Be Portable. What Builders Should Make of It](https://iridescentseraphim.org/2026/12/08/openai-microsoft-nvidia-and-notion-want-your-agents-context-to-be-portable-what-builders-should-make-of-it/) · 2026-12-08
+- [구글, FTC와 10억 달러 합의하고 학교에 ‘AI 없는 검색’ 선택권을 준다: AI 기능의 ‘끄는 스위치’도 제품 설계다](https://iridescentseraphim.org/2026/12/18/%ea%b5%ac%ea%b8%80-ftc%ec%99%80-10%ec%96%b5-%eb%8b%ac%eb%9f%ac-%ed%95%a9%ec%9d%98%ed%95%98%ea%b3%a0-%ed%95%99%ea%b5%90%ec%97%90-ai-%ec%97%86%eb%8a%94-%ea%b2%80%ec%83%89-%ec%84%a0/) · 2026-12-18
+- [Google’s $1 Billion FTC Deal Gives Schools AI-Free Search: The Off Switch Is Part of the Product](https://iridescentseraphim.org/2026/12/18/googles-1-billion-ftc-deal-gives-schools-ai-free-search-the-off-switch-is-part-of-the-product/) · 2026-12-18
+- [UK Regulator Orders Meta to Keep Rival AI Agents on WhatsApp: Distribution Is the New Battleground for AI Agents](https://iridescentseraphim.org/2026/12/18/uk-regulator-orders-meta-to-keep-rival-ai-agents-on-whatsapp-distribution-is-the-new-battleground-for-ai-agents/) · 2026-12-18
+- [영국 CMA, Meta에 “WhatsApp에서 경쟁 AI 에이전트 막지 말라” 임시조치: AI 에이전트 경쟁은 이제 유통 채널 싸움이다](https://iridescentseraphim.org/2026/12/18/%ec%98%81%ea%b5%ad-cma-meta%ec%97%90-whatsapp%ec%97%90%ec%84%9c-%ea%b2%bd%ec%9f%81-ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8-%eb%a7%89%ec%a7%80-%eb%a7%90%eb%9d%bc-%ec%9e%84%ec%8b%9c%ec%a1%b0/) · 2026-12-18
+- [GitLab Hid Instructions for AI Agents in Its Issue Pages. Helpful Context or Prompt Injection?](https://iridescentseraphim.org/2026/12/18/gitlab-hid-instructions-for-ai-agents-in-its-issue-pages-helpful-context-or-prompt-injection/) · 2026-12-18
 <!-- BLOG:END -->
 
 <sub>New posts on [iridescentseraphim.org](https://iridescentseraphim.org) are added here automatically every day.</sub>
