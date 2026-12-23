@@ -72,23 +72,19 @@ I define the problem first, then improve AI systems against measurable criteria<
 | :-- | :-- |
 | **Teen&nbsp;Mental&nbsp;Wellness&nbsp;App**<br><sub>Intern&nbsp;at&nbsp;아이들이아이앤씨&nbsp;·&nbsp;AI&nbsp;Engineer<br>Started&nbsp;2026.10.01</sub> | **A conversational AI mental wellness web application that helps teens express their worries and sort them into facts, interpretations and feelings**<br><sub>FastAPI · React · Korean BM25 · Dense Embedding · Qdrant · RRF-based Hybrid RAG · Session vector memory · Conversation context restoration · Pre- and post-generation evidence checks and rewriting · Safety design for crisis expressions · Emotion journal and mind check-ins · 485 automated regression tests</sub> |
 
-## 📊 GitHub Stats
+<details>
+<summary><strong>📊 GitHub Stats</strong></summary>
 
 <div align="center">
-
 <img width="38%" src="https://github-readme-stats.vercel.app/api?username=elena89y&amp;show_icons=true&amp;hide_border=true&amp;title_color=7c3aed&amp;icon_color=ec4899&amp;text_color=8b949e&amp;bg_color=00000000&amp;hide_rank=true&amp;custom_title=Elle%27s%20GitHub%20Stats" alt="GitHub activity statistics" />
 <img width="38%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elena89y&amp;layout=compact&amp;hide_border=true&amp;title_color=7c3aed&amp;text_color=8b949e&amp;bg_color=00000000" alt="Most used languages in public repositories" />
 
 <img width="52%" src="https://streak-stats.demolab.com?user=elena89y&locale=en&hide_border=true&background=00000000&ring=7C3AED&fire=EC4899&currStreakLabel=7C3AED&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E&stroke=8B949E40" alt="GitHub Streak" />
 
+<img src="./assets/contribution-activity.svg" width="65%" alt="GitHub contribution activity over the last 30 days" />
+<img src="./assets/contribution-snake.svg" width="65%" alt="Animated contribution calendar" />
 </div>
 
-<details>
-<summary>Contribution Activity</summary>
-<div align="center">
-<img src="./assets/contribution-activity.svg" width="76%" alt="GitHub contribution activity over the last 30 days" />
-<img src="./assets/contribution-snake.svg" width="76%" alt="Animated contribution calendar" />
-</div>
 </details>
 
 ## ✨ Career Journey
