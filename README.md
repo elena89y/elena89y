@@ -47,16 +47,16 @@
 
 | 프로젝트 | 소개 |
 | :-- | :-- |
-| [**Dodu**](https://github.com/the-dodu-team/dodu)<br><sub>프런트엔드&nbsp;·&nbsp;리서치</sub> | **스스로 정한 작업의 시작 약속을 실제 행동으로 연결하도록 돕는 웹앱/PWA**<br><sub>React + TypeScript로 홈·온보딩·약속 작성/관리·사진 인증 흐름 화면 구현 · 로그인·세션 복원·약속·자기보고 API 연결 · 알림 권한 확인·복구 흐름 · 화면 전환 포커스·캘린더 접근성 보완</sub> |
+| [**Dodu**](https://github.com/the-dodu-team/dodu)<br><sub>프런트엔드&nbsp;·&nbsp;리서치</sub> | **스스로 정한 작업의 시작 약속을 실제 행동으로 연결하도록 돕는 웹앱/PWA**<br><sub>React · TypeScript 기반 홈 및 온보딩, 약속 작성·관리, 사진 인증 화면 구현 · 로그인 및 세션 복원 · 약속·자기보고 API 연동 · 알림 권한 확인 및 복구 흐름 · 화면 전환 포커스 관리 및 캘린더 접근성 개선</sub> |
 
 #### ✅ 완료
 
 | 프로젝트 | 소개 |
 | :-- | :-- |
-| [**Zeta&nbsp;Story&nbsp;Archive**](https://github.com/elena89y/zeta-story-archive)<br><sub>개인<br>제타(스캐터랩)&nbsp;지원&nbsp;사전과제</sub> | **AI 스토리 플랫폼 제타의 장면을 구조화해 기록하고, 고정한 기억을 `*지문*`으로 입력창에 다시 넣는 크롬 익스텐션**<br><sub>규칙 기반 + 선택형 LLM 분석, 실패 시 자동 대체 · 실제 Chromium E2E</sub> |
-| [**AdNova**](https://github.com/elena89y/ai-ad-generator-AdNova)<br><sub>팀장&nbsp;·&nbsp;PM&nbsp;·&nbsp;Full-stack</sub> | **상품 사진은 그대로 두고 배경·무드만 바꾼 광고 이미지와 카피를 만드는 서비스**<br><sub>요구사항 및 기능 명세서 / API 명세서 작성 · OAuth 로그인·크레딧 구독·SNS 공유 백엔드(FastAPI) · Next.js 프런트엔드 전체 디자인·구현, 관리자 대시보드 기획 · Higgsfield AI로 메인 영상 제작 · CI(GitHub Actions) · GCP [배포](https://adnova.iridescentseraphim.org/)</sub> |
-| [**RFP&nbsp;RAG&nbsp;System**](https://github.com/elena89y/AI-based-RFP-RAG-System)<br><sub>팀장&nbsp;·&nbsp;PM&nbsp;·&nbsp;평가&nbsp;설계</sub> | **공공조달 제안요청서(HWP 665 + PDF 25)를 묻고 답하는 RAG 시스템**<br><sub>요구사항 명세서·기능명세서 작성 · 평가셋 500문항(5개 유형) 설계 · RAGAS + 커스텀 지표(False Refusal · Wrong Amount Rate) 평가 설계 총괄 · eval_batch 25개 통합 검수</sub> |
-| [**Pill-tering**<br>**Pill&nbsp;Image&nbsp;Recognition**](https://github.com/elena89y/Oral_Pill_Image_Recognition_Team3)<br><sub>팀장&nbsp;·&nbsp;PM&nbsp;·&nbsp;AI&nbsp;Engineer</sub> | **경구용 알약 이미지 객체 탐지**<br><sub>YOLOv8s 최종 모델 코드 작성(0.989 → 0.994) · Faster R-CNN 백본(ResNet50/101/34) 비교 실험 후 YOLO 전환 제안 · W&B 실험 추적 파이프라인 구축 · 추론 Normalize 누락 발견(0.675 → 0.816) · AMP로 GPU OOM 해결 · Kaggle mAP **0.99451**, **1위**</sub> |
+| [**Zeta&nbsp;Story&nbsp;Archive**](https://github.com/elena89y/zeta-story-archive)<br><sub>스캐터랩&nbsp;지원&nbsp;사전과제<br>개인&nbsp;프로젝트</sub> | **AI 스토리 플랫폼 제타의 대화 장면을 구조화하여 기록하고, 고정한 기억을 지문 형태로 다시 활용할 수 있도록 지원하는 비공식 Chrome 확장 프로그램**<br><sub>규칙 기반 및 선택형 LLM 분석 · 분석 실패 시 대체 처리 · 장면 기록 및 기억 관리 · Chromium 기반 E2E 테스트</sub> |
+| [**AdNova**](https://github.com/elena89y/ai-ad-generator-AdNova)<br><sub>팀장&nbsp;·&nbsp;PM&nbsp;·&nbsp;Full-stack</sub> | **상품 이미지의 정체성을 유지하면서 배경과 분위기를 변경하여 광고 이미지 및 카피를 생성하는 AI 광고 제작 서비스**<br><sub>요구사항·기능·API 명세서 작성 · Google/Kakao/Naver OAuth, 크레딧 및 구독, SNS 공유 관련 FastAPI 백엔드 개발 · Next.js 프런트엔드 디자인 및 구현 · 관리자 대시보드 기획 · 메인 영상 제작 · GitHub Actions CI 및 GCP [배포](https://adnova.iridescentseraphim.org/)</sub> |
+| [**RFP&nbsp;RAG&nbsp;System**](https://github.com/elena89y/AI-based-RFP-RAG-System)<br><sub>팀장&nbsp;·&nbsp;PM&nbsp;·&nbsp;AI&nbsp;평가&nbsp;설계</sub> | **공공조달 제안요청서 690개 문서를 대상으로 질의응답을 제공하는 Hybrid RAG 시스템**<br><sub>BM25·Dense Retrieval·RRF·Reranker 기반 검색 아키텍처 활용 · 요구사항 및 기능 명세서 작성 · 5개 질문 유형별 평가 데이터 500문항 설계 · RAGAS 및 커스텀 평가 지표 설계 · False Refusal / Wrong Amount Rate 검증 · 평가 배치 25개 통합 검수<br>팀 프로젝트 검색 성능: Hit@5 **0.918** · MRR **0.829**</sub> |
+| [**Pill-tering**<br>**Pill&nbsp;Image&nbsp;Recognition**](https://github.com/elena89y/Oral_Pill_Image_Recognition_Team3)<br><sub>팀장&nbsp;·&nbsp;PM&nbsp;·&nbsp;AI&nbsp;Engineer</sub> | **경구용 알약 이미지의 객체 탐지 및 인식 성능을 개선하는 Computer Vision 프로젝트**<br><sub>YOLOv8 최종 모델 코드 작성 · Faster R-CNN 백본 비교 실험 및 YOLO 전환 제안 · Weights & Biases 실험 추적 파이프라인 구축 · 추론 전처리 Normalize 누락 발견 및 수정 · AMP 기반 GPU OOM 문제 해결<br>Kaggle Public Leaderboard **1위** / Private Leaderboard **2위**</sub> |
 
 ## 🔒 Private Projects
 <sub>코드는 비공개 · 상단일수록 최신순</sub>
@@ -75,7 +75,7 @@
 
 | 프로젝트 | 소개 |
 | :-- | :-- |
-| **청소년&nbsp;마음관리&nbsp;AI&nbsp;서비스**<br><sub>아이들이아이앤씨&nbsp;인턴&nbsp;·&nbsp;AI&nbsp;Engineer<br>기획&nbsp;2026.10.01</sub> | **청소년이 고민을 표현하고 사실·해석·감정을 구분하여 정리할 수 있도록 지원하는 대화형 AI 마음관리 웹 애플리케이션**<br><sub>FastAPI · React · 한국어 BM25 · Dense Embedding · Qdrant · RRF 기반 Hybrid RAG · 세션 벡터 메모리 · 대화 맥락 복원 · 생성 전후 근거 검증 및 재작성 · 위기 표현 대응 안전 설계 · 감정일기 및 마음 체크 · 자동 회귀 테스트 485개 구축</sub> |
+| **청소년&nbsp;마음관리&nbsp;앱**<br><sub>아이들이아이앤씨&nbsp;인턴&nbsp;·&nbsp;AI&nbsp;Engineer<br>기획&nbsp;2026.10.01</sub> | **청소년이 고민을 표현하고 사실·해석·감정을 구분하여 정리할 수 있도록 지원하는 대화형 AI 마음관리 웹 애플리케이션**<br><sub>FastAPI · React · 한국어 BM25 · Dense Embedding · Qdrant · RRF 기반 Hybrid RAG · 세션 벡터 메모리 · 대화 맥락 복원 · 생성 전후 근거 검증 및 재작성 · 위기 표현 대응 안전 설계 · 감정일기 및 마음 체크 · 자동 회귀 테스트 485개 구축</sub> |
 
 ## 📊 GitHub Stats
 
