@@ -72,23 +72,19 @@
 | :-- | :-- |
 | **청소년&nbsp;마음관리&nbsp;앱**<br><sub>아이들이아이앤씨&nbsp;인턴&nbsp;·&nbsp;AI&nbsp;Engineer<br>기획&nbsp;2026.10.01</sub> | **청소년이 고민을 표현하고 사실·해석·감정을 구분하여 정리할 수 있도록 지원하는 대화형 AI 마음관리 웹 애플리케이션**<br><sub>FastAPI · React · 한국어 BM25 · Dense Embedding · Qdrant · RRF 기반 Hybrid RAG · 세션 벡터 메모리 · 대화 맥락 복원 · 생성 전후 근거 검증 및 재작성 · 위기 표현 대응 안전 설계 · 감정일기 및 마음 체크 · 자동 회귀 테스트 485개 구축</sub> |
 
-## 📊 GitHub Stats
+<details>
+<summary><strong>📊 GitHub Stats</strong></summary>
 
 <div align="center">
-
 <img width="38%" src="https://github-readme-stats.vercel.app/api?username=elena89y&amp;show_icons=true&amp;hide_border=true&amp;title_color=7c3aed&amp;icon_color=ec4899&amp;text_color=8b949e&amp;bg_color=00000000&amp;hide_rank=true&amp;custom_title=Elle%27s%20GitHub%20Stats" alt="GitHub activity statistics" />
 <img width="38%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elena89y&amp;layout=compact&amp;hide_border=true&amp;title_color=7c3aed&amp;text_color=8b949e&amp;bg_color=00000000" alt="Most used languages in public repositories" />
 
 <img width="52%" src="https://streak-stats.demolab.com?user=elena89y&locale=ko&hide_border=true&background=00000000&ring=7C3AED&fire=EC4899&currStreakLabel=7C3AED&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E&stroke=8B949E40" alt="GitHub Streak" />
 
+<img src="./assets/contribution-activity.svg" width="65%" alt="GitHub contribution activity over the last 30 days" />
+<img src="./assets/contribution-snake.svg" width="65%" alt="Animated contribution calendar" />
 </div>
 
-<details>
-<summary>Contribution Activity</summary>
-<div align="center">
-<img src="./assets/contribution-activity.svg" width="76%" alt="GitHub contribution activity over the last 30 days" />
-<img src="./assets/contribution-snake.svg" width="76%" alt="Animated contribution calendar" />
-</div>
 </details>
 
 ## ✨ Career Journey
