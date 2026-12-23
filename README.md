@@ -22,17 +22,17 @@
 
 ## 🛠 Tech Stack
 
-| 분야 | 기술 |
-| :-- | :-- |
-| **AI & ML** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn" /> <img src="https://img.shields.io/badge/Transformers-E9A726?style=flat-square&amp;logo=huggingface&amp;logoColor=black" alt="Transformers" /> |
-| **LLM & RAG** | <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="OpenAI API" /> <img src="https://img.shields.io/badge/ChromaDB-D65B77?style=flat-square" alt="ChromaDB" /> <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" alt="Qdrant" /> <img src="https://img.shields.io/badge/BM25-7164B5?style=flat-square" alt="BM25" /> <img src="https://img.shields.io/badge/RAGAS-009ACD?style=flat-square" alt="RAGAS" /> |
-| **Computer Vision** | <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square" alt="YOLO" /> <img src="https://img.shields.io/badge/Faster_R--CNN-5368AF?style=flat-square" alt="Faster R-CNN" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" /> |
-| **Generative AI** | <img src="https://img.shields.io/badge/Stable_Diffusion-A855F7?style=flat-square" alt="Stable Diffusion" /> <img src="https://img.shields.io/badge/ComfyUI-172B4D?style=flat-square" alt="ComfyUI" /> |
-| **AI Evaluation** | <img src="https://img.shields.io/badge/Weights_%26_Biases-FFBE00?style=flat-square&amp;logo=weightsandbiases&amp;logoColor=black" alt="Weights &amp; Biases" /> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&amp;logo=pytest&amp;logoColor=white" alt="pytest" /> |
-| **Backend** | <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&amp;logo=sqlalchemy&amp;logoColor=white" alt="SQLAlchemy" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" /> |
-| **Frontend** | <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&amp;logo=react&amp;logoColor=black" alt="React" /> <img src="https://img.shields.io/badge/Chrome_Extension-4285F4?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Chrome Extension" /> |
-| **Mobile**<br><sub>학습 및 개발 중</sub> | <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter" /> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&amp;logo=dart&amp;logoColor=white" alt="Dart" /> |
-| **Cloud & DevOps** | <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&amp;logo=googlecloud&amp;logoColor=white" alt="Google Cloud" /> <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&amp;logo=nginx&amp;logoColor=white" alt="Nginx" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" /> |
+<div>
+<strong>AI &amp; ML</strong> &nbsp; <img height="18" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" /> <img height="18" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" /> <img height="18" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn" /> <img height="18" src="https://img.shields.io/badge/Transformers-E9A726?style=flat-square&amp;logo=huggingface&amp;logoColor=black" alt="Transformers" /><br/>
+<strong>LLM &amp; RAG</strong> &nbsp; <img height="18" src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="OpenAI API" /> <img height="18" src="https://img.shields.io/badge/ChromaDB-D65B77?style=flat-square" alt="ChromaDB" /> <img height="18" src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" alt="Qdrant" /> <img height="18" src="https://img.shields.io/badge/BM25-7164B5?style=flat-square" alt="BM25" /> <img height="18" src="https://img.shields.io/badge/RAGAS-009ACD?style=flat-square" alt="RAGAS" /><br/>
+<strong>Computer Vision</strong> &nbsp; <img height="18" src="https://img.shields.io/badge/YOLO-111F68?style=flat-square" alt="YOLO" /> <img height="18" src="https://img.shields.io/badge/Faster_R--CNN-5368AF?style=flat-square" alt="Faster R-CNN" /> <img height="18" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" /><br/>
+<strong>Generative AI</strong> &nbsp; <img height="18" src="https://img.shields.io/badge/Stable_Diffusion-A855F7?style=flat-square" alt="Stable Diffusion" /> <img height="18" src="https://img.shields.io/badge/ComfyUI-172B4D?style=flat-square" alt="ComfyUI" /><br/>
+<strong>AI Evaluation</strong> &nbsp; <img height="18" src="https://img.shields.io/badge/Weights_%26_Biases-FFBE00?style=flat-square&amp;logo=weightsandbiases&amp;logoColor=black" alt="Weights &amp; Biases" /> <img height="18" src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&amp;logo=pytest&amp;logoColor=white" alt="pytest" /><br/>
+<strong>Backend</strong> &nbsp; <img height="18" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" /> <img height="18" src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&amp;logo=sqlalchemy&amp;logoColor=white" alt="SQLAlchemy" /> <img height="18" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" /><br/>
+<strong>Frontend</strong> &nbsp; <img height="18" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" /> <img height="18" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" /> <img height="18" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" /> <img height="18" src="https://img.shields.io/badge/React-61DAFB?style=flat-square&amp;logo=react&amp;logoColor=black" alt="React" /> <img height="18" src="https://img.shields.io/badge/Chrome_Extension-4285F4?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Chrome Extension" /><br/>
+<strong>Mobile</strong> <sub>(학습 및 개발 중)</sub> &nbsp; <img height="18" src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter" /> <img height="18" src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&amp;logo=dart&amp;logoColor=white" alt="Dart" /><br/>
+<strong>Cloud &amp; DevOps</strong> &nbsp; <img height="18" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" /> <img height="18" src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&amp;logo=googlecloud&amp;logoColor=white" alt="Google Cloud" /> <img height="18" src="https://img.shields.io/badge/Nginx-009639?style=flat-square&amp;logo=nginx&amp;logoColor=white" alt="Nginx" /> <img height="18" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" /><br/>
+</div>
 
 ## 🚀 Projects
 
@@ -72,27 +72,20 @@
 | :-- | :-- |
 | **청소년&nbsp;마음관리&nbsp;앱**<br><sub>아이들이아이앤씨&nbsp;인턴&nbsp;·&nbsp;AI&nbsp;Engineer<br>기획&nbsp;2026.10.01</sub> | **청소년이 고민을 표현하고 사실·해석·감정을 구분하여 정리할 수 있도록 지원하는 대화형 AI 마음관리 웹 애플리케이션**<br><sub>FastAPI · React · 한국어 BM25 · Dense Embedding · Qdrant · RRF 기반 Hybrid RAG · 세션 벡터 메모리 · 대화 맥락 복원 · 생성 전후 근거 검증 및 재작성 · 위기 표현 대응 안전 설계 · 감정일기 및 마음 체크 · 자동 회귀 테스트 485개 구축</sub> |
 
-## 📊 GitHub Stats
+<details>
+<summary><strong>📊 GitHub Stats</strong></summary>
 
 <div align="center">
+<img width="38%" src="https://github-readme-stats.vercel.app/api?username=elena89y&amp;show_icons=true&amp;hide_border=true&amp;title_color=7c3aed&amp;icon_color=ec4899&amp;text_color=8b949e&amp;bg_color=00000000&amp;hide_rank=true&amp;custom_title=Elle%27s%20GitHub%20Stats" alt="GitHub activity statistics" />
+<img width="38%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elena89y&amp;layout=compact&amp;hide_border=true&amp;title_color=7c3aed&amp;text_color=8b949e&amp;bg_color=00000000" alt="Most used languages in public repositories" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=elena89y&amp;show_icons=true&amp;hide_border=true&amp;title_color=7c3aed&amp;icon_color=ec4899&amp;text_color=8b949e&amp;bg_color=00000000&amp;hide_rank=true" alt="GitHub activity statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elena89y&amp;layout=compact&amp;hide_border=true&amp;title_color=7c3aed&amp;text_color=8b949e&amp;bg_color=00000000" alt="Most used languages in public repositories" />
+<img width="52%" src="https://streak-stats.demolab.com?user=elena89y&locale=ko&hide_border=true&background=00000000&ring=7C3AED&fire=EC4899&currStreakLabel=7C3AED&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E&stroke=8B949E40" alt="GitHub Streak" />
 
-<sub>공개 저장소 기준 · 언어 비중은 코드 분포이며 숙련도를 의미하지 않습니다.</sub>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=elena89y&locale=ko&hide_border=true&background=00000000&ring=7C3AED&fire=EC4899&currStreakLabel=7C3AED&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E&stroke=8B949E40" alt="GitHub Streak" />
-
-<br/><br/>
-
-<img src="./assets/contribution-activity.svg" width="100%" alt="GitHub contribution activity over the last 30 days" />
-<img src="./assets/contribution-snake.svg" width="100%" alt="Animated contribution calendar" />
-
-<sub>활동 그래프와 Snake는 GitHub에서 조회 가능한 기여 집계만 표시하며 매일 자동 갱신됩니다. 비공개 저장소명과 코드 내용은 수집하지 않습니다.</sub>
-
+<img src="./assets/contribution-activity.svg" width="65%" alt="GitHub contribution activity over the last 30 days" />
+<img src="./assets/contribution-snake.svg" width="65%" alt="Animated contribution calendar" />
 </div>
+
+</details>
 
 ## ✨ Career Journey
 
