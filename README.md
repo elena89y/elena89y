@@ -81,6 +81,13 @@
 
 <div align="center">
 
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=elena89y&amp;show_icons=true&amp;hide_border=true&amp;title_color=7c3aed&amp;icon_color=ec4899&amp;text_color=8b949e&amp;bg_color=00000000&amp;hide_rank=true" alt="GitHub activity statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elena89y&amp;layout=compact&amp;hide_border=true&amp;title_color=7c3aed&amp;text_color=8b949e&amp;bg_color=00000000" alt="Most used languages in public repositories" />
+
+<sub>공개 저장소 기준 · 언어 비중은 코드 분포이며 숙련도를 의미하지 않습니다.</sub>
+
+<br/><br/>
+
 <img src="https://streak-stats.demolab.com?user=elena89y&locale=ko&hide_border=true&background=00000000&ring=7C3AED&fire=EC4899&currStreakLabel=7C3AED&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E&stroke=8B949E40" alt="GitHub Streak" />
 
 </div>
