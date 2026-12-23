@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="145" viewBox="0 0 850 145" role="img" aria-labelledby="title desc">
+<title id="title">Contribution activity</title><desc id="desc">Awaiting GitHub activity data.</desc>
+<defs><linearGradient id="accent"><stop stop-color="#8c5bc2"/><stop offset="1" stop-color="#de88bb"/></linearGradient><linearGradient id="area" x1="0" x2="0" y1="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#b38bdc" stop-opacity=".27"/><stop offset="1" stop-color="#b38bdc" stop-opacity=".025"/></linearGradient></defs>
+<rect x="1" y="1" width="848" height="143" rx="22" fill="#fbf8fe" stroke="#e6dcee"/>
+<rect x="1" y="1" width="848" height="5" rx="2.5" fill="url(#accent)"/><text x="32" y="47" font-family="system-ui, sans-serif" font-size="23" fill="#352344" font-weight="650" text-anchor="start">Contribution activity</text><text x="32" y="82" font-family="system-ui, sans-serif" font-size="15" fill="#675775" font-weight="400" text-anchor="start">Waiting for first GitHub activity sync after merge</text><text x="32" y="111" font-family="system-ui, sans-serif" font-size="13" fill="#675775" font-weight="400" text-anchor="start">No estimated or demo activity is shown here.</text>
+</svg>

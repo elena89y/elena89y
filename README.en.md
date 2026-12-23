@@ -13,31 +13,26 @@ I define the problem first, then improve AI systems against measurable criteria<
 <img src="https://komarev.com/ghpvc/?username=elena89y&label=Profile%20Views&color=7c3aed&style=flat-square" alt="Profile Views" />
 </div>
 
+## 🌸 Highlights
+
+<div align="center">
+<img src="./assets/constellation-divider.svg" width="100%" alt="" />
+<img src="./assets/profile-highlights-en.svg" width="100%" alt="4 languages · approx. 7 years B2B overseas sales · independent AI research · TOEIC 985 · OPIc AL" />
+</div>
+
 ## 🛠 Tech Stack
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Chrome_Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAGAS-009ACD?style=flat-square" />
-  <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square" />
-  <img src="https://img.shields.io/badge/Weights_%26_Biases-FFBE00?style=flat-square&logo=weightsandbiases&logoColor=black" />
-  <img src="https://img.shields.io/badge/Stable_Diffusion-A855F7?style=flat-square" />
-  <img src="https://img.shields.io/badge/ComfyUI-172B4D?style=flat-square" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-</p>
+| Area | Technologies |
+| :-- | :-- |
+| **AI & ML** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn" /> <img src="https://img.shields.io/badge/Transformers-E9A726?style=flat-square&amp;logo=huggingface&amp;logoColor=black" alt="Transformers" /> |
+| **LLM & RAG** | <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="OpenAI API" /> <img src="https://img.shields.io/badge/ChromaDB-D65B77?style=flat-square" alt="ChromaDB" /> <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" alt="Qdrant" /> <img src="https://img.shields.io/badge/BM25-7164B5?style=flat-square" alt="BM25" /> <img src="https://img.shields.io/badge/RAGAS-009ACD?style=flat-square" alt="RAGAS" /> |
+| **Computer Vision** | <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square" alt="YOLO" /> <img src="https://img.shields.io/badge/Faster_R--CNN-5368AF?style=flat-square" alt="Faster R-CNN" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" /> |
+| **Generative AI** | <img src="https://img.shields.io/badge/Stable_Diffusion-A855F7?style=flat-square" alt="Stable Diffusion" /> <img src="https://img.shields.io/badge/ComfyUI-172B4D?style=flat-square" alt="ComfyUI" /> |
+| **AI Evaluation** | <img src="https://img.shields.io/badge/Weights_%26_Biases-FFBE00?style=flat-square&amp;logo=weightsandbiases&amp;logoColor=black" alt="Weights &amp; Biases" /> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&amp;logo=pytest&amp;logoColor=white" alt="pytest" /> |
+| **Backend** | <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&amp;logo=sqlalchemy&amp;logoColor=white" alt="SQLAlchemy" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" /> |
+| **Frontend** | <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&amp;logo=react&amp;logoColor=black" alt="React" /> <img src="https://img.shields.io/badge/Chrome_Extension-4285F4?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Chrome Extension" /> |
+| **Mobile**<br><sub>Learning & developing</sub> | <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter" /> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&amp;logo=dart&amp;logoColor=white" alt="Dart" /> |
+| **Cloud & DevOps** | <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&amp;logo=googlecloud&amp;logoColor=white" alt="Google Cloud" /> <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&amp;logo=nginx&amp;logoColor=white" alt="Nginx" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" /> |
 
 ## 🚀 Projects
 
@@ -81,8 +76,28 @@ I define the problem first, then improve AI systems against measurable criteria<
 
 <div align="center">
 
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=elena89y&amp;show_icons=true&amp;hide_border=true&amp;title_color=7c3aed&amp;icon_color=ec4899&amp;text_color=8b949e&amp;bg_color=00000000&amp;hide_rank=true" alt="GitHub activity statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elena89y&amp;layout=compact&amp;hide_border=true&amp;title_color=7c3aed&amp;text_color=8b949e&amp;bg_color=00000000" alt="Most used languages in public repositories" />
+
+<sub>Public repository statistics · Language proportions represent code distribution, not proficiency.</sub>
+
+<br/><br/>
+
 <img src="https://streak-stats.demolab.com?user=elena89y&locale=en&hide_border=true&background=00000000&ring=7C3AED&fire=EC4899&currStreakLabel=7C3AED&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E&stroke=8B949E40" alt="GitHub Streak" />
 
+<br/><br/>
+
+<img src="./assets/contribution-activity.svg" width="100%" alt="GitHub contribution activity over the last 30 days" />
+<img src="./assets/contribution-snake.svg" width="100%" alt="Animated contribution calendar" />
+
+<sub>The graph and snake show GitHub-visible contribution totals only, refreshed daily. Private repository names and code are not collected.</sub>
+
+</div>
+
+## ✨ Career Journey
+
+<div align="center">
+<img src="./assets/career-journey-en.svg" width="100%" alt="B2B Overseas Sales → MBA → AI Engineering → AI Product Development" />
 </div>
 
 ## 💼 Experience
