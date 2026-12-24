@@ -102,11 +102,11 @@
 ## 📝 Recent Posts
 
 <!-- BLOG:START -->
+- [9,100 Malicious AI Agent Skills Gamed a Skills Directory’s Rankings: Agent Skills Are Now a Supply Chain](https://iridescentseraphim.org/2026/12/24/9100-malicious-ai-agent-skills-gamed-a-skills-directorys-rankings-agent-skills-are-now-a-supply-chain/) · 2026-12-24
+- [스킬 디렉터리 인기 순위를 장악한 악성 AI 에이전트 스킬 9,100개: 에이전트 스킬도 이제 공급망이다](https://iridescentseraphim.org/2026/12/24/%ec%8a%a4%ed%82%ac-%eb%94%94%eb%a0%89%ed%84%b0%eb%a6%ac-%ec%9d%b8%ea%b8%b0-%ec%88%9c%ec%9c%84%eb%a5%bc-%ec%9e%a5%ec%95%85%ed%95%9c-%ec%95%85%ec%84%b1-ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8-%ec%8a%a4/) · 2026-12-24
+- [HSBC Shuts Out AI Agents as UK Open Banking Opens a Door: Financial Agents Need Identity and a Defined Mandate](https://iridescentseraphim.org/2026/12/24/hsbc-shuts-out-ai-agents-as-uk-open-banking-opens-a-door-financial-agents-need-identity-and-a-defined-mandate/) · 2026-12-24
+- [HSBC는 AI 에이전트를 막고, 영국 오픈뱅킹은 길을 열었다: 금융 에이전트에 필요한 건 ‘신원’과 ‘위임 범위’다](https://iridescentseraphim.org/2026/12/24/hsbc%eb%8a%94-ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8%eb%a5%bc-%eb%a7%89%ea%b3%a0-%ec%98%81%ea%b5%ad-%ec%98%a4%ed%94%88%eb%b1%85%ed%82%b9%ec%9d%80-%ea%b8%b8%ec%9d%84-%ec%97%b4%ec%97%88%eb%8b%a4/) · 2026-12-24
 - [구글, FTC와 10억 달러 합의하고 학교에 ‘AI 없는 검색’ 선택권을 준다: AI 기능의 ‘끄는 스위치’도 제품 설계다](https://iridescentseraphim.org/2026/12/18/%ea%b5%ac%ea%b8%80-ftc%ec%99%80-10%ec%96%b5-%eb%8b%ac%eb%9f%ac-%ed%95%a9%ec%9d%98%ed%95%98%ea%b3%a0-%ed%95%99%ea%b5%90%ec%97%90-ai-%ec%97%86%eb%8a%94-%ea%b2%80%ec%83%89-%ec%84%a0/) · 2026-12-18
-- [Google’s $1 Billion FTC Deal Gives Schools AI-Free Search: The Off Switch Is Part of the Product](https://iridescentseraphim.org/2026/12/18/googles-1-billion-ftc-deal-gives-schools-ai-free-search-the-off-switch-is-part-of-the-product/) · 2026-12-18
-- [UK Regulator Orders Meta to Keep Rival AI Agents on WhatsApp: Distribution Is the New Battleground for AI Agents](https://iridescentseraphim.org/2026/12/18/uk-regulator-orders-meta-to-keep-rival-ai-agents-on-whatsapp-distribution-is-the-new-battleground-for-ai-agents/) · 2026-12-18
-- [영국 CMA, Meta에 “WhatsApp에서 경쟁 AI 에이전트 막지 말라” 임시조치: AI 에이전트 경쟁은 이제 유통 채널 싸움이다](https://iridescentseraphim.org/2026/12/18/%ec%98%81%ea%b5%ad-cma-meta%ec%97%90-whatsapp%ec%97%90%ec%84%9c-%ea%b2%bd%ec%9f%81-ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8-%eb%a7%89%ec%a7%80-%eb%a7%90%eb%9d%bc-%ec%9e%84%ec%8b%9c%ec%a1%b0/) · 2026-12-18
-- [GitLab Hid Instructions for AI Agents in Its Issue Pages. Helpful Context or Prompt Injection?](https://iridescentseraphim.org/2026/12/18/gitlab-hid-instructions-for-ai-agents-in-its-issue-pages-helpful-context-or-prompt-injection/) · 2026-12-18
 <!-- BLOG:END -->
 
 <sub>[iridescentseraphim.org](https://iridescentseraphim.org)에 올라오는 새 글이 매일 자동으로 반영됩니다.</sub>
